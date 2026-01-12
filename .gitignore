@@ -1,0 +1,9 @@
+# PyInstaller Artifacts
+__pycache__/
+*.spec
+build/
+dist/
+
+# Virtual Environments (if you used one)
+venv/
+env/
